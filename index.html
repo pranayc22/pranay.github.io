@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Pranay Chand's Timetable</title>
+    <!-- Use Poppins font for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📅 Mr. Pranay Chand's Timetable</h1>
+    </header>
+
+    <!-- Controls -->
+    <div id="top-controls">
+        <label for="dayFilter">Filter by Day:</label>
+        <select id="dayFilter" aria-label="Filter timetable by day">
+            <option value="All">All</option>
+            <option value="Monday">Monday</option>
+            <option value="Wednesday">Wednesday</option>
+            <option value="Friday">Friday</option>
+            <option value="Saturday">Saturday</option>
+            <option value="Sunday">Sunday</option>
+        </select>
+
+        <input 
+            type="text" 
+            id="searchBox" 
+            placeholder="Search course or instructor" 
+            aria-label="Search timetable"
+        >
+
+        <!-- Dark Mode Toggle Button -->
+        <button id="darkToggle" title="Toggle dark mode">💡</button>
+    </div>
+
+    <main>
+        <!-- Timetable -->
+        <div class="timetable">
+            <table id="timetable">
+                <caption>Semester Timetable</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Course</th>
+                        <th scope="col">Credits</th>
+                        <th scope="col">Section</th>
+                        <th scope="col">Instructor</th>
+                        <th scope="col">Time</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Mode & Location</th>
+                        <th scope="col">Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>SM59.2007 Developing Leadership Skills</td>
+                        <td>3(3-0)</td>
+                        <td>A</td>
+                        <td>Ms. Paige Dobkin<br>Mr. Pachara Yongjiraron</td>
+                        <td>18:00–21:00</td>
+                        <td>Mon, 11 Aug 2025</td>
+                        <td>In class: SOM EKK CR2</td>
+                        <td>Elective for MBA and MSc-IF</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>SM59.2007 Developing Leadership Skills</td>
+                        <td>3(3-0)</td>
+                        <td>A</td>
+                        <td>Ms. Paige Dobkin<br>Mr. Pachara Yongjiraron</td>
+                        <td>18:00–21:00</td>
+                        <td>Wed, 13 Aug 2025</td>
+                        <td>In class: SOM EKK CR2</td>
+                        <td>Elective for MBA and MSc-IF</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>SM59.2002 Business of Frontier Tech</td>
+                        <td>3(3-0)</td>
+                        <td>E</td>
+                        <td>Mr. Kevin Pereira</td>
+                        <td>16:00–21:00</td>
+                        <td>Fri, 15 Aug 2025</td>
+                        <td>In class: SOM EKK CR2</td>
+                        <td>Elective for MBA and MSc-IF</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>SM59.2002 Business of Frontier Tech</td>
+                        <td>3(3-0)</td>
+                        <td>E</td>
+                        <td>Mr. Kevin Pereira</td>
+                        <td>09:00–18:00</td>
+                        <td>Sat, 16 Aug 2025</td>
+                        <td>In class: SOM EKK CR2</td>
+                        <td>Elective for MBA and MSc-IF</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>SM59.2002 Business of Frontier Tech</td>
+                        <td>3(3-0)</td>
+                        <td>E</td>
+                        <td>Mr. Kevin Pereira</td>
+                        <td>09:00–18:00</td>
+                        <td>Sun, 17 Aug 2025</td>
+                        <td>In class: SOM EKK CR2</td>
+                        <td>Elective for MBA and MSc-IF</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Interactivity -->
+     <script src="timetable.js"></Script>
+
+
+</body>
+</html>
